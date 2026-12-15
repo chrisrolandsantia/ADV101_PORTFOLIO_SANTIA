@@ -4,7 +4,7 @@ import SkillBadge from "../../components/SkillBadge";
 import { skills } from "../../data/skills";
 
 export const metadata = {
-  title: "About | Chris Roland D. Santia",
+  title: "About | Portfolio",
   description:
     "Learn more about Chris Roland D. Santia, BS Information Technology student at Holy Cross of Davao College and aspiring web developer.",
 };

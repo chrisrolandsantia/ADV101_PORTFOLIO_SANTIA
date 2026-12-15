@@ -2,7 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 
 export const metadata = {
-  title: "Home | Chris Roland D. Santia",
+  title: "Home | Portfolio",
   description:
     "Personal web developer portfolio of Chris Roland D. Santia, BS Information Technology student at Holy Cross of Davao College.",
 };

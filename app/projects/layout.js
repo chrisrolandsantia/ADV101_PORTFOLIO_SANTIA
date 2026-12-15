@@ -1,5 +1,5 @@
 export const metadata = {
-  title: "Projects | Chris Roland D. Santia",
+  title: "Projects | Portfolio",
   description:
     "Explore web development projects, academic outputs, and interactive builds by Chris Roland D. Santia.",
 };

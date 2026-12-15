@@ -1,5 +1,5 @@
 export const metadata = {
-  title: "Contact | Chris Roland D. Santia",
+  title: "Contact | Portfolio",
   description:
     "Get in touch with Chris Roland D. Santia via email, GitHub, or the interactive contact form.",
 };

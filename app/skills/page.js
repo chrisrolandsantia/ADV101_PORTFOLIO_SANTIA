@@ -3,7 +3,7 @@ import SkillBadge from "../../components/SkillBadge";
 import { skills } from "../../data/skills";
 
 export const metadata = {
-  title: "Skills | Chris Roland D. Santia",
+  title: "Skills | Portfolio",
   description:
     "Technical skills, frontend and backend technologies, and downloadable resume of Chris Roland D. Santia.",
 };
