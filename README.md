@@ -3,7 +3,7 @@
 A responsive, multi-page personal portfolio website built with **Next.js (App Router)**, **JavaScript**, and **Tailwind CSS** for the **ADV101 Final Project**. It showcases my background, technical skills, academic projects, downloadable resume, and contact form.
 
 ## Live Demo
-- **Vercel Deployment:** [Add your live Vercel link here]
+- **Vercel Deployment:** https://adv101-portfolio-santia.vercel.app
 - **GitHub Repository:** https://github.com/chrisrolandsantia/ADV101_PORTFOLIO_SANTIA
 
 ## Features
