@@ -60,11 +60,11 @@ export default function HomePage() {
 
         <Image
           src="/me.jpg"
-          alt="Photo of Chris Roland D. Santia"
-          width={640}
-          height={640}
+          alt="Avatar of Chris Roland D. Santia"
+          width={320}
+          height={320}
           priority
-          className="order-first mx-auto aspect-square w-48 rounded-full object-cover object-top ring-1 ring-slate-300 ring-offset-4 ring-offset-white dark:ring-slate-700 dark:ring-offset-slate-950 md:order-last md:mx-0 md:w-full"
+          className="mx-auto aspect-square w-36 shrink-0 rounded-full object-cover object-top ring-2 ring-blue-700/40 ring-offset-4 ring-offset-white dark:ring-blue-400/40 dark:ring-offset-slate-950 sm:w-44 md:mx-0"
         />
       </div>
 
