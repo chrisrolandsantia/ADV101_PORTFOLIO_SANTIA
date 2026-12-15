@@ -41,13 +41,13 @@ export default function AboutPage() {
           </ul>
         </div>
 
-        <Image
+      <Image
           src="/me.jpg"
           alt="Photo of Chris Roland D. Santia"
           width={640}
           height={640}
           priority
-          className="order-first aspect-square w-48 rounded-full object-cover object-top ring-1 ring-slate-300 ring-offset-4 ring-offset-white dark:ring-slate-700 dark:ring-offset-slate-950 md:order-last md:w-full"
+          className="order-first mx-auto aspect-square w-48 rounded-full object-cover object-top ring-1 ring-slate-300 ring-offset-4 ring-offset-white dark:ring-slate-700 dark:ring-offset-slate-950 md:order-last md:mx-0 md:w-full"
         />
       </div>
     </section>
