@@ -1,85 +1,72 @@
 import Image from "next/image";
 import Link from "next/link";
 
-const symbols = [
-  ["</>", "14%", "62%"],
-  ["{}", "10%", "86%"],
-  ["()", "24%", "42%"],
-  ["[]", "62%", "10%"],
-  ["=>", "70%", "58%"],
-  ["::", "40%", "92%"],
-  ["==", "52%", "72%"],
-  ["++", "82%", "30%"],
-];
-
-export default function HomePage() {
+export default function Home() {
   return (
-    <section className="relative flex min-h-[calc(100vh-16rem)] flex-col">
+    <section className="relative overflow-hidden py-10 sm:py-16 md:py-24">
+      {/* Decorative Code Symbols — Desktop/Tablet lang para hindi mag-overlap sa mobile text */}
       <div
         aria-hidden="true"
-        className="pointer-events-none fixed inset-0 overflow-hidden"
+        className="pointer-events-none hidden select-none font-mono text-slate-400/20 dark:text-slate-600/25 md:block"
       >
-        <div className="absolute inset-0 bg-gradient-to-br from-blue-200/70 via-white to-white dark:from-blue-500/20 dark:via-slate-950 dark:to-slate-950" />
-        <div
-          className="absolute inset-0 text-slate-200/60 dark:text-slate-800/60"
-          style={{
-            backgroundImage:
-              "linear-gradient(to right, currentColor 1px, transparent 1px), linear-gradient(to bottom, currentColor 1px, transparent 1px)",
-            backgroundSize: "200px 200px",
-          }}
-        />
-        {symbols.map(([s, top, left]) => (
-          <span
-            key={s}
-            className="absolute text-3xl text-slate-200 dark:text-slate-800"
-            style={{ top, left }}
-          >
-            {s}
-          </span>
-        ))}
+        <span className="absolute right-12 top-6 text-3xl">{"{}"}</span>
+        <span className="absolute right-36 top-16 text-4xl">{"</>"}</span>
+        <span className="absolute left-1/2 top-44 text-3xl">{"()"}</span>
+        <span className="absolute bottom-28 left-16 text-3xl">{"[]"}</span>
+        <span className="absolute bottom-16 right-40 text-3xl">{"=>"}</span>
       </div>
 
-      <div className="relative my-auto flex flex-col-reverse items-start justify-between gap-8 py-10 md:flex-row md:items-center">
-        <div>
-          <p className="text-3xl font-bold text-slate-700 dark:text-slate-300 sm:text-4xl">
-            Hello! <span aria-hidden="true">👋</span>
-          </p>
-          <h1 className="mt-4 text-4xl font-bold leading-tight sm:text-6xl">
-            I'm{" "}
-            <span className="text-blue-700 dark:text-blue-400">
-              Chris Roland D. Santia
-            </span>
-          </h1>
-          <p className="mt-4 text-lg font-semibold text-slate-700 dark:text-slate-300">
-            BS Information Technology Student • Aspiring Web Developer
-          </p>
-          <p className="mt-3 text-base tracking-wide text-slate-600 dark:text-slate-400 sm:text-lg">
-            Code. Create. Innovate.
-          </p>
+      <div className="mx-auto flex max-w-5xl flex-col items-center gap-8 px-4 text-center md:flex-row md:items-center md:justify-between md:gap-12 md:text-left">
+        {/* Profile Photo — Centered sa mobile, right side sa desktop */}
+        <div className="relative order-1 shrink-0 md:order-2">
+          <div className="relative h-40 w-40 overflow-hidden rounded-full border-4 border-blue-500/30 shadow-xl shadow-blue-500/10 sm:h-52 sm:w-52 md:h-64 md:w-64">
+            <Image
+              src="/profile.jpg"
+              alt="Chris Roland D. Santia"
+              fill
+              priority
+              className="object-cover object-top"
+            />
+          </div>
         </div>
 
-        <Image
-          src="/me.jpg"
-          alt="Avatar of Chris Roland D. Santia"
-          width={320}
-          height={320}
-          className="aspect-square w-36 shrink-0 rounded-full object-cover ring-2 ring-blue-700/40 ring-offset-4 ring-offset-white dark:ring-blue-400/40 dark:ring-offset-slate-950 sm:w-44"
-        />
-      </div>
+        {/* Hero Text & Buttons */}
+        <div className="order-2 max-w-2xl md:order-1">
+          <p className="mb-3 font-mono text-xl font-semibold text-slate-700 dark:text-slate-200 sm:text-2xl">
+            Hello! <span className="inline-block">👋</span>
+          </p>
 
-      <div className="relative flex flex-wrap gap-3">
-        <Link
-          href="/projects"
-          className="rounded-lg bg-slate-900 px-7 py-3.5 text-base font-medium text-white hover:bg-slate-700 dark:bg-white dark:text-slate-900 dark:hover:bg-slate-200"
-        >
-          View my projects
-        </Link>
-        <Link
-          href="/contact"
-          className="rounded-lg border border-slate-300 px-7 py-3.5 text-base font-medium hover:bg-slate-900/5 dark:border-slate-700 dark:hover:bg-white/10"
-        >
-          Contact me
-        </Link>
+          <h1 className="font-mono text-3xl font-bold leading-tight tracking-tight text-blue-600 dark:text-blue-400 sm:text-4xl md:text-5xl">
+            I&apos;m Chris Roland D. Santia
+          </h1>
+
+          <p className="mt-4 font-mono text-sm font-medium text-slate-700 dark:text-slate-200 sm:text-base md:text-lg">
+            BS Information Technology Student{" "}
+            <span className="hidden sm:inline">•</span>
+            <span className="block sm:inline"> Aspiring Web Developer</span>
+          </p>
+
+          <p className="mt-2 font-mono text-xs tracking-wide text-slate-500 dark:text-slate-400 sm:text-sm">
+            Code. Create. Innovate.
+          </p>
+
+          {/* CTA Buttons — Side-by-side sa mobile at desktop */}
+          <div className="mt-7 flex flex-wrap items-center justify-center gap-3 sm:gap-4 md:justify-start">
+            <Link
+              href="/projects"
+              className="rounded-xl bg-slate-900 px-5 py-3 font-mono text-sm font-semibold text-white shadow-sm transition hover:bg-slate-800 dark:bg-white dark:text-slate-950 dark:hover:bg-slate-200"
+            >
+              View my projects
+            </Link>
+
+            <Link
+              href="/contact"
+              className="rounded-xl border border-slate-300 bg-transparent px-5 py-3 font-mono text-sm font-semibold text-slate-800 transition hover:border-blue-500 hover:text-blue-600 dark:border-slate-700 dark:text-slate-200 dark:hover:border-blue-400 dark:hover:text-blue-400"
+            >
+              Contact me
+            </Link>
+          </div>
+        </div>
       </div>
     </section>
   );

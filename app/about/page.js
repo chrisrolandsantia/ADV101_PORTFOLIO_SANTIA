@@ -1,53 +1,51 @@
 import Image from "next/image";
-import SectionTitle from "../../components/SectionTitle";
-import SkillBadge from "../../components/SkillBadge";
-import { skills } from "../../data/skills";
+import SectionTitle from "@/components/SectionTitle";
 
 export default function AboutPage() {
   return (
-    <section>
+    <section className="mx-auto max-w-5xl px-4 py-10 sm:py-14">
       <SectionTitle title="About me" />
 
-      <div className="grid items-start gap-10 md:grid-cols-[1fr_16rem]">
-        <div>
-          <p className="text-lg leading-8 text-slate-600 dark:text-slate-400">
-            I'm Chris Roland D. Santia, an Information Technology student
+      <div className="mt-8 flex flex-col items-center gap-8 md:flex-row md:items-start md:gap-12">
+        {/* Profile Picture — Centered sa mobile, top-aligned sa desktop */}
+        <div className="relative h-44 w-44 shrink-0 overflow-hidden rounded-full border-4 border-blue-500/30 shadow-lg sm:h-52 sm:w-52">
+          <Image
+            src="/profile.jpg"
+            alt="Chris Roland D. Santia"
+            fill
+            className="object-cover object-top"
+          />
+        </div>
+
+        {/* Bio & Career Goals */}
+        <div className="space-y-6 text-left font-mono text-sm leading-relaxed text-slate-700 dark:text-slate-300 sm:text-base">
+          <p>
+            I&apos;m Chris Roland D. Santia, an Information Technology student
             who enjoys turning ideas into working websites and apps. I started
-            with plain HTML and CSS, and now I'm learning React and
+            with plain HTML and CSS, and now I&apos;m learning React and
             Tailwind CSS to build cleaner and more interactive interfaces.
           </p>
 
-          <h3 className="mt-8 text-xl font-bold">Career Goals</h3>
-          <p className="mt-2 text-base leading-7 text-slate-600 dark:text-slate-400">
-            My goal is to become a full-stack web developer capable of building
-            scalable, accessible, and user-centered web applications that solve
-            real-world problems in my community and beyond.
-          </p>
-
-          <dl className="mt-8 grid grid-cols-[7rem_1fr] gap-y-3 text-base sm:text-lg">
-            <dt className="text-slate-500 dark:text-slate-400">Course</dt>
-            <dd>BS Information Technology</dd>
-            <dt className="text-slate-500 dark:text-slate-400">School</dt>
-            <dd>Holy Cross of Davao College</dd>
-            <dt className="text-slate-500 dark:text-slate-400">Location</dt>
-            <dd>Davao City, Philippines</dd>
-          </dl>
-
-          <h3 className="mt-8 text-xl font-bold">Core Skills</h3>
-          <ul className="mt-4 flex flex-wrap gap-2">
-            {skills.map((s) => (
-              <SkillBadge key={s} name={s} />
-            ))}
-          </ul>
+          <div className="pt-2">
+            <h2 className="mb-3 font-mono text-lg font-bold text-slate-900 dark:text-white sm:text-xl">
+              Career Goals
+            </h2>
+            <ul className="list-inside list-disc space-y-2 text-slate-700 dark:text-slate-300">
+              <li>
+                Build responsive, accessible, and user-friendly full-stack web
+                applications.
+              </li>
+              <li>
+                Strengthen my proficiency in modern JavaScript frameworks such
+                as React and Next.js.
+              </li>
+              <li>
+                Gain real-world software development experience through
+                internships and collaborative projects.
+              </li>
+            </ul>
+          </div>
         </div>
-
-        <Image
-          src="/me.jpg"
-          alt="Photo of Chris Roland D. Santia"
-          width={640}
-          height={640}
-          className="order-first aspect-square w-48 rounded-full object-cover ring-1 ring-slate-300 ring-offset-4 ring-offset-white dark:ring-slate-700 dark:ring-offset-slate-950 md:order-last md:w-full"
-        />
       </div>
     </section>
   );
