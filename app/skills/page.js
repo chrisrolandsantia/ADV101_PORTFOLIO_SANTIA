@@ -2,6 +2,12 @@ import SectionTitle from "../../components/SectionTitle";
 import SkillBadge from "../../components/SkillBadge";
 import { skills } from "../../data/skills";
 
+export const metadata = {
+  title: "Skills | Chris Roland D. Santia",
+  description:
+    "Technical skills, frontend and backend technologies, and downloadable resume of Chris Roland D. Santia.",
+};
+
 export default function SkillsPage() {
   return (
     <section>

@@ -3,6 +3,12 @@ import SectionTitle from "../../components/SectionTitle";
 import SkillBadge from "../../components/SkillBadge";
 import { skills } from "../../data/skills";
 
+export const metadata = {
+  title: "About | Chris Roland D. Santia",
+  description:
+    "Learn more about Chris Roland D. Santia, BS Information Technology student at Holy Cross of Davao College and aspiring web developer.",
+};
+
 export default function AboutPage() {
   return (
     <section>
@@ -41,7 +47,7 @@ export default function AboutPage() {
           </ul>
         </div>
 
-      <Image
+        <Image
           src="/me.jpg"
           alt="Photo of Chris Roland D. Santia"
           width={640}
