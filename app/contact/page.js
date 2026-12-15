@@ -4,7 +4,7 @@ import { useState } from "react";
 import SectionTitle from "../../components/SectionTitle";
 
 const link =
-  "underline underline-offset-4 hover:text-teal-700 dark:hover:text-teal-300";
+  "break-all underline underline-offset-4 hover:text-teal-700 dark:hover:text-teal-300";
 
 export default function ContactPage() {
   const [form, setForm] = useState({ name: "", email: "", message: "" });
@@ -39,15 +39,15 @@ export default function ContactPage() {
     <section>
       <SectionTitle title="Contact" />
 
-      <dl className="mb-12 grid grid-cols-[7rem_1fr] gap-y-3 text-lg">
+      <dl className="mb-12 grid grid-cols-1 gap-y-2 text-base sm:grid-cols-[7rem_1fr] sm:gap-y-3 sm:text-lg">
         <dt className="text-slate-500 dark:text-slate-400">Email</dt>
-        <dd>
+        <dd className="mb-2 sm:mb-0">
           <a className={link} href="mailto:chrisroland.santia@hcdc.edu.ph">
             chrisroland.santia@hcdc.edu.ph
           </a>
         </dd>
         <dt className="text-slate-500 dark:text-slate-400">GitHub</dt>
-        <dd>
+        <dd className="mb-2 sm:mb-0">
           <a
             className={link}
             href="https://github.com/chrisrolandsantia"
@@ -128,7 +128,7 @@ export default function ContactPage() {
 
         <button
           type="submit"
-          className="rounded-lg bg-slate-900 px-6 py-3 text-sm font-semibold text-white hover:bg-slate-700 dark:bg-white dark:text-slate-900 dark:hover:bg-slate-200"
+          className="w-full rounded-lg bg-slate-900 px-6 py-3 text-sm font-semibold text-white hover:bg-slate-700 dark:bg-white dark:text-slate-900 dark:hover:bg-slate-200 sm:w-auto"
         >
           Send Message
         </button>
